@@ -16,7 +16,7 @@ jobs:
           node-version: 20
 
       - name: Buka ZIP proyek
-        run: unzip -q pos_ronda_eps2_project.zip
+        run: unzip -q "$(ls *.zip | head -1)"
 
       - name: Pasang library sistem untuk Chrome
         run: |
